@@ -1,6 +1,9 @@
+minimumReleaseAge: 1440
+
 packages:
-  - "packages/*"
-  - "apps/*"
+  - packages/*
+  - apps/*
+
 
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
@@ -8,3 +11,8 @@ onlyBuiltDependencies:
   - esbuild
   - sharp
   - workerd
+
+overrides:
+  esbuild@<=0.24.2: '>=0.25.0'
+  tar-fs@>=2.0.0 <2.1.4: '>=2.1.4'
+  vite@>=7.1.0 <=7.1.4: '>=7.1.5'
